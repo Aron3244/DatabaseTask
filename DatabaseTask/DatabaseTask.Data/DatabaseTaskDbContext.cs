@@ -8,16 +8,25 @@ namespace DatabaseTask.Data
     {
         public DatabaseTaskDbContext(DbContextOptions<DatabaseTaskDbContext> options)
             : base(options) { }
-        public DbSet<Prison> Prisones { get; set; }
-        public DbSet<Block> Blocks { get; set; }
-        public DbSet<Chamber> Chambers { get; set; }
-        public DbSet<Prisoner> Prisoners { get; set; }
-        public DbSet<Crime> Crimes { get; set; }
-        public DbSet<Punishment> Punishments { get; set; }
-        public DbSet<Guest> Guests { get; set; }
-        public DbSet<Visiting> Visitings { get; set; }
-        public DbSet<Guard> Guards { get; set; }
-        public DbSet<Shift> Shifts { get; set; }
 
+        // näide, kuidas teha, kui lisate domaini alla ühe objekti
+        // migratsioonid peavad tulema siia libary-sse e TARge20.Data alla.
+        public DbSet<Hotel> Hotels { get; set; }
+
+        public DbSet<Room> Rooms { get; set; }
+
+        public DbSet<Booking> Bookings { get; set; }
+
+        public DbSet<Guests> Guests { get; set; }
+
+        public DbSet<Employee> Employees { get; set; }
+
+        public DbSet<Service> Services { get; set; }
+
+        public DbSet<ServiceOrder> ServiceOrders { get; set; }
+
+        public DbSet<Payment> Payments { get; set; }
+
+        public DbSet<Payroll> Payrolls { get; set; }
     }
 }
